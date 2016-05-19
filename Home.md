@@ -1,6 +1,6 @@
 # Welcome to the Hunger-frontend wiki! :sparkles:
 
-Here you'll find information about the frontend part of "Oregon Hunger Equation". Please read the Collaborating page for how to get involved.
+Here you'll find information about the frontend part of "Oregon Hunger Equation". Please read the [Collaborating](https://github.com/hackoregon/Hunger-frontend/wiki/Collaborating) page for how to get involved.
 
 **NOTE**: This repository is included as a submodule of https://github.com/hackoregon/Hunger
 
