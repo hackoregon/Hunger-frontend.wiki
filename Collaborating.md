@@ -15,10 +15,7 @@ As of 2016-5-19, the base branch is `develop`, so that's the branch you should c
  cd Hunger-frontend
  npm install
 ```
-
-`npm run start` currently runs webpack-dev-server which compiles the Javascript and loads styles and fonts. **The build will fail at this point** because fonts source files are not included in the repository. You can find them in our Slack channel, along with all other design assets (just ask for an invite). Put the font files referenced in 'Darwin.css' and 'TTChocolates.css' into `src/styles/fonts`. Just to be clear, **please do not commit these font source files.** They should be included in the `.gitignore` for that reason.
-
-Alternatively, you can run it will fallback fonts by going into `src/components/App/App.js` and commenting out the lines that require/import 'Darwin.css' and 'TTChocolates.css'.
+`npm run start` runs webpack-dev-server which compiles the Javascript and loads styles.
 
 ## Workflow
 
